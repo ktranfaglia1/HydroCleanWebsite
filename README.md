@@ -66,3 +66,7 @@ It still did its job, and building it taught me how to learn a technology from s
 ## Author
 
 **[Kyle Tranfaglia](https://github.com/ktranfaglia1)**
+
+## License
+
+[MIT](LICENSE)
